@@ -1,0 +1,8 @@
+tensorflow
+numpy
+pandas
+pillow
+kaggle
+nltk
+matplotlib
+tqdm
