@@ -7,7 +7,7 @@ max_len = 40
 def build_model(vocab_size):
     # image branch
     img_input = Input(shape=(2048,))
-    x1 = Dropout(0.4)(img_input)
+    x1 = Dropout(0.5)(img_input)
     x1 = Dense(256, activation="relu")(x1)
 
     # text branch

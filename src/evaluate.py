@@ -13,7 +13,7 @@ actual = []
 predicted = []
 
 for i, name in enumerate(test_images):
-    pred = generate_caption(name).split()
+    pred = generate_caption(name).split()[:500]
 
     refs = []
     for cap in captions[name]:
