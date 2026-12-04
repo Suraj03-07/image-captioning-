@@ -5,8 +5,8 @@ from beam import beam_search_caption
 captions = pickle.load(open("data/captions_clean.pkl", "rb"))
 split = pickle.load(open("data/split.pkl", "rb"))
 
-# same 500 images as the greedy baseline
-test_images = split["test"][:500]
+# same 500 images as the greedy baseline    
+test_images = split["test"]
 print("Images:", len(test_images))
 
 actual = []
